@@ -14,11 +14,18 @@ API de gestão de tarefas feita com Node.js, Express e MySQL, no padrão MVC.
 
 ## Endpoints
 
-_(Sprint 2: uma linha para cada rota da API)_
-
 | Método | Rota | O que faz | Status de sucesso |
 |---|---|---|:---:|
-| GET | /tarefas | _(preencher)_ | 200 |
+| GET | /tarefas | Lista todas as tarefas cadastradas | 200 |
+| GET | /tarefas/:id | Busca uma tarefa específica pelo ID | 200 |
+| POST | /tarefas | Cria uma nova tarefa | 201 |
+| PUT | /tarefas/:id | Atualiza os dados de uma tarefa existente | 200 |
+| DELETE | /tarefas/:id | Remove uma tarefa pelo ID | 200 |
+| GET | /categorias | Lista todas as categorias cadastradas | 200 |
+| GET | /categorias/:id | Busca uma categoria específica pelo ID | 200 |
+| POST | /categorias | Cria uma nova categoria | 201 |
+| PUT | /categorias/:id | Atualiza os dados de uma categoria existente | 200 |
+| DELETE | /categorias/:id | Remove uma categoria pelo ID | 200 |
 
 ## Diagrama de classes
 
@@ -56,6 +63,6 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 ## Reflexão final
 
-- **O que aprendi:** _(preencher)_
-- **O que foi mais difícil:** _(preencher)_
-- **O que eu faria diferente:** _(preencher)_
+- **O que aprendi:** Aprendi a estruturar uma API REST completa utilizando Node.js, Express e MySQL na arquitetura MVC, além de implementar relacionamentos entre tabelas (tarefas e categorias) e gerenciar entregas por sprints usando o GitHub Projects.
+- **O que foi mais difícil:** Configurar a integração entre o banco de dados relacional e as rotas da aplicação, garantindo que o relacionamento entre tarefas e categorias e os códigos de status HTTP funcionassem corretamente nos testes automatizados.
+- **O que eu faria diferente:** Testaria cada rota isoladamente assim que fosse criada e organizaria melhor a divisão das tarefas no quadro desde o início da sprint para evitar acúmulo de ajustes na reta final.
