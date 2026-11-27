@@ -9,6 +9,12 @@ const STATUS = ["a_fazer", "fazendo", "feita"];
 async function listarTarefas(filtros) {
   const [linhas] = await db.query("SELECT * FROM tarefas");
   let resultado = linhas;
+  if (filtros && filtros.status) {
+    resultado = resultado.filter((t) => t.status === filtros.status);
+  }
+  if (filtros && filtros.prioridade) {
+    resultado = resultado.filter((t) => t.prioridade === filtros.prioridade);
+  }
   return resultado;
 }
 
