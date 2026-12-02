@@ -53,11 +53,11 @@ API de gestão de tarefas feita com Node.js, Express e MySQL, no padrão MVC.
 
 **Quadro no início:**
 
-![Quadro no início do Sprint 2](docs/sprint2-inicio.png)
+![Quadro no início do Sprint 2](docs/sprint2-inicio1.png)
 
 **Quadro no fim:**
 
-![Quadro no fim do Sprint 2](docs/sprint2-fim.png)
+![Quadro no fim do Sprint 2](docs/sprint2-fim1.png)
 
 **Placar do `npm run conferir`:** Sprint 1:  de 14 · Sprint 2: 8 de 8 · Bônus: 5 de 5
 
